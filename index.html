@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favourite Hobby</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="topbar">
+        <div class="topbar-inner">
+            <a href="index.html" class="topbar-title">My Favourite Hobby</a>
+            <div class="topbar-links">
+                <a href="arenaofvalor.html" class="topbar-btn">Arena of Valor (ROV)</a>
+                <a href="roblox.html" class="topbar-btn">Roblox</a>
+                <a href="dbl.html" class="topbar-btn">DB Legends</a>
+            </div>
+        </div>
+    </nav>
+    <section class="container">
+        <div class="card" id="introduction">
+            <h2>Introduction</h2>
+            <p>My favourite hobby is playing mobile games. It brings me joy and happiness. I love mobile games because it's easy to access anytime anywhere, and it can also be competitive so that adds to the fun. And my name is..<br><b style="font-size: 30px; margin-left: 120px;">Irfan Dawloh M.3/4 No.15</b></p>
+        </div>
+        <div class="card" id="how-started">
+            <h2>How I Got Started</h2>
+            <p>I started playing mobile games when I got my first smartphone. Since then, it has become a regular part of my daily routine.</p>
+        </div>
+        <div class="card" id="favourite-games">
+            <h2>My Favourite Games</h2>
+            <p>
+                <a href="arenaofvalor.html" class="game-title">>Arena of Valor(RoV)<</a> - A fast-paced mobile game where teams of 5 battle to destroy the enemy base using unique heroes with special abilities.
+            </p>
+            <p>
+                <a href="roblox.html"  class="game-title">>Roblox<</a> - An online platform where users can create, play, and share games made by other players.
+            </p>
+            <p>
+                <a href="dbl.html" class="game-title">>Dragon Ball Legends<</a> - Dragon Ball Legends is a fast-paced mobile fighting game where players battle using a card-based combat system with different characters from the Dragon Ball universe. There are many modes, including special events mode, PvP, or story.
+            </p>
+            <p style="color:#ff3b00; text-align:center; margin-top:1rem; font-weight:700;">
+                Click Game Title To Learn More
+            </p>
+        </div>
+        <div class="stats-card" id="stats">
+            <h2>Stats</h2>
+            <div class="stats-content">
+                <span class="stats-label">Total hours played:</span>
+                <span class="stats-hours">2000+ hours and still counting</span>
+            </div>
+            <div class="stats-content">
+                <span class="stats-label">Highest Rank in DBL:</span>
+                <span class="stats-hours">Diamond</span>
+            </div>
+            <div class="stats-content">
+                <span class="stats-label">Matches in RoV:</span>
+                <span class="stats-hours">800+</span>
+            </div>
+            <div class="stats-content">
+                <span class="stats-label">Experiences played in Roblox:</span>
+                <span class="stats-hours">130+</span>
+            </div>
+            <span class="clock-emoji">🕒</span>
+        </div>
+    </section>
+    <section class="gallery-section" id="gallery">
+        <div class="gallery-title">Gallery & Experiences</div>
+        <div class="gallery-row">
+            <a href="#img1-modal" class="gallery-img-box" tabindex="0">
+                <img src="rov.jpg" alt="Arena of Valor" class="gallery-img">
+            </a>
+            <a href="#img2-modal" class="gallery-img-box" tabindex="0">
+                <img src="roblox.jpg" alt="Roblox" class="gallery-img">
+            </a>
+            <a href="#img3-modal" class="gallery-img-box" tabindex="0">
+                <img src="dbl.png" alt="DBL" class="gallery-img">
+            </a>
+        </div>
+        <div id="img1-modal" class="gallery-modal">
+            <a href="#gallery" class="gallery-modal-close" title="Close">&times;</a>
+            <div class="modal-content-split">
+                <div class="modal-text">
+                    <h2 class="rgb-heading">My ROV Experience</h2>
+                    <p>I started playing this game first time at around 3-4 years ago. Then I got bored, deleted the game, stopped playing for a long long time. And I just started playing this game again around late 2024. I had a great time playing this game with friends.</p>
+                </div>
+                <div class="modal-image">
+                    <img src="rov.jpg" alt="Arena of Valor" class="gallery-modal-img">
+                </div>
+            </div>
+        </div>
+        <div id="img2-modal" class="gallery-modal">
+            <a href="#gallery" class="gallery-modal-close" title="Close">&times;</a>
+            <div class="modal-content-split">
+                <div class="modal-text">
+                    <h2 class="rgb-heading">My Roblox Experience</h2>
+                    <p>Roblox was one of the first games I've ever played. I started playing since I was 8 years old, and never stopped playing since, only took a break but never quitted the game. I had a very fun experience talking to random people online, playing minigames and overall spending time with my friends in the platform.</p>
+                </div>
+                <div class="modal-image">
+                    <img src="roblox.jpg" alt="Roblox" class="gallery-modal-img">
+                </div>
+            </div>
+        </div>
+        <div id="img3-modal" class="gallery-modal">
+            <a href="#gallery" class="gallery-modal-close" title="Close">&times;</a>
+            <div class="modal-content-split">
+                <div class="modal-text">
+                    <h2 class="rgb-heading">My DBL Experience</h2>
+                    <p>I started playing since M.2 but took a really long break since M.3 started. I used to have so much fun playing Legends, it was a very good dragon ball game. Unfortunately I got bored of it.</p>
+                </div>
+                <div class="modal-image">
+                    <img src="dbl.png" alt="DBL" class="gallery-modal-img">
+                </div>
+            </div>
+        </div>
+    </section>
+    <script>
+        // Scroll to card functionality
+        function scrollToCard(cardId) {
+            const element = document.getElementById(cardId);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                // Add a temporary highlight effect
+                element.style.animation = 'none';
+                setTimeout(() => {
+                    element.style.animation = 'cardHighlight 0.6s ease-out';
+                }, 10);
+            }
+        }
+
+        // Handle URL hash navigation on page load
+        window.addEventListener('load', function() {
+            if (window.location.hash) {
+                const cardId = window.location.hash.substring(1);
+                scrollToCard(cardId);
+            }
+            window.scrollTo(0, 0);
+        });
+
+        // Allow clicking cards to update URL
+        document.addEventListener('click', function(e) {
+            const card = e.target.closest('.card, .stats-card');
+            if (card && card.id) {
+                window.location.hash = card.id;
+            }
+        });
+    </script>
+    <a href="#" class="back-to-top" aria-label="Back to top">Back to top</a>
+</body>
+</html>

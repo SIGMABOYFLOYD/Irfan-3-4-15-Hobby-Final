@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Roblox</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-roblox">
+    <nav class="topbar">
+        <div class="topbar-inner">
+            <a href="index.html" class="topbar-title">My Favourite Hobby</a>
+            <div class="topbar-links">
+                <a href="arenaofvalor.html" class="topbar-btn">Arena of Valor (ROV)</a>
+                <a href="roblox.html" class="topbar-btn">Roblox</a>
+                <a href="dbl.html" class="topbar-btn">DB Legends</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container">
+        <div class="card" id="why-enjoy">
+            <h2>Why I Enjoy Roblox</h2>
+            <p>Roblox has thousands(or even millions) of experiences inside the platform to try out, and some of them are very fun! Even if some are very time-consuming and makes you addicted, it still offers lots of fun things and challenges to play. And it's also one of the best ways to connect with friends.</p>
+            <img src="roblox_.jpg" alt="Roblox gameplay" class="info-image">
+        </div>
+
+        <div class="card" id="fun-fact">
+            <h2>Fun Fact</h2>
+            <p>Roblox started as a simple game-building platform in 2006 but has since grown into a massive online community where players can create, share, and play games made by others. With over 200 million active users, it's become a hub for creativity, offering everything from obstacle courses to virtual concerts, and even hosting events with real-world brands like Gucci and Nike!</p>
+        </div>
+
+        <div class="card" id="favourite-moments">
+            <h2>My Favourite Moments</h2>
+            <p>One of my favourite moments while playing Roblox happened while I play a game called "Warfare Tycoon" with a friend, and I sniped someone thousands of meters away while flying on a helicopter, very fun and exciting experience. And I also love the moments I play Roblox with friends.</p>
+            <a href="#movieroblox-modal" class="gallery-img-box" tabindex="0">
+                <img src="movieroblox.jpg" alt="Roblox Movie Gameplay" id="movieroblox" class="gallery-img">
+            </a>
+            <p id="robloxmoviedesc">Click image to learn more.</p>
+        </div>
+
+        <div class="card" id="recommended">
+            <h2>Recommended For:</h2>
+            <p>
+                Creative players who love creating and customizing their own world.<br>
+                People who enjoy exploring a huge variety of games in 1 platform<br>
+                Groups of friends who like doing activities with eachother online
+            </p>
+        </div>
+    </section>
+
+    <script>
+        // Scroll to card functionality
+        function scrollToCard(cardId) {
+            const element = document.getElementById(cardId);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                element.style.animation = 'none';
+                setTimeout(() => {
+                    element.style.animation = 'cardHighlight 0.6s ease-out';
+                }, 10);
+            }
+        }
+
+        // Handle URL hash navigation on page load
+        window.addEventListener('load', function() {
+            if (window.location.hash) {
+                const cardId = window.location.hash.substring(1);
+                scrollToCard(cardId);
+            }
+            window.scrollTo(0, 0);
+        });
+
+        // Allow clicking cards to update URL
+        document.addEventListener('click', function(e) {
+            const card = e.target.closest('.card, .stats-card');
+            if (card && card.id) {
+                window.location.hash = card.id;
+            }
+        });
+    </script>
+    <a href="#" class="back-to-top" aria-label="Back to top">Back to top</a>
+    <div id="movieroblox-modal" class="gallery-modal">
+        <a href="#favourite-moments" class="gallery-modal-close" title="Close">&times;</a>
+        <div class="modal-content-split">
+            <div class="modal-text">
+                <h2 class="rgb-heading">Roblox Cinema</h2>
+                <p>This is one of the Roblox moments I love the most. It happened around a year ago, me and my friends basically bought tickets, popcorns, ice creams, take pictures, and even go to the toilet, we did everything we do when going to a real life cinema, but in Roblox!</p>
+            </div>
+            <div class="modal-image">
+                <img src="movieroblox.jpg" alt="Roblox Movie Gameplay" class="gallery-modal-img">
+            </div>
+        </div>
+    </div>
+</body>
+</html>

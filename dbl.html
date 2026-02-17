@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Dragon Ball Legends</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-legends">
+    <nav class="topbar">
+        <div class="topbar-inner">
+            <a href="index.html" class="topbar-title">My Favourite Hobby</a>
+            <div class="topbar-links">
+                <a href="arenaofvalor.html" class="topbar-btn">Arena of Valor (ROV)</a>
+                <a href="roblox.html" class="topbar-btn">Roblox</a>
+                <a href="dbl.html" class="topbar-btn">DB Legends</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container">
+        <div class="card" id="why-enjoy">
+            <h2>Why I Enjoy Legends</h2>
+            <p>I love Dragon Ball Legends because it makes me practice my reaction time, an ability that I can use for other things too, and it's very exciting when summoning characters and when playing ranked matches.</p>
+            <img src="dbl1.jpg" alt="Legends Gameplay" class="info-image" id="dblpic">
+        </div>
+
+        <div class="card" id="fun-fact">
+            <h2>Fun Fact</h2>
+            <p>This game features a special non-canon character called <b>Shallot.</b> A character designed by Akira Toriyama, the creator of Dragon Ball himself.</p>
+        </div>
+
+        <div class="card" id="favourite-moments">
+            <h2>My Favourite Moments</h2>
+            <p>One of my favourite moments while playing Legends is when I finally summoned and got the new featured character of the event at that time.</p>
+            <a href="#dblmoment-modal" class="gallery-img-box" tabindex="0">
+                <img src="summondbl.jpg" alt="Dragon Ball Legends summon moment" id="dblmoment" class="gallery-img">
+            </a>
+            <p id="dblmoviedesc">Click image to learn more.</p>
+        </div>
+
+        <div class="card" id="recommended">
+            <h2>Recommended For:</h2>
+            <p>
+                People who love fast paced mobile games<br>
+                Lovers of Dragon Ball<br>
+                People who enjoy collecting characters and forming teams
+            </p>
+        </div>
+    </section>
+
+    <script>
+        // Scroll to card functionality
+        function scrollToCard(cardId) {
+            const element = document.getElementById(cardId);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                element.style.animation = 'none';
+                setTimeout(() => {
+                    element.style.animation = 'cardHighlight 0.6s ease-out';
+                }, 10);
+            }
+        }
+
+        // Handle URL hash navigation on page load
+        window.addEventListener('load', function() {
+            if (window.location.hash) {
+                const cardId = window.location.hash.substring(1);
+                scrollToCard(cardId);
+            }
+            window.scrollTo(0, 0);
+        });
+
+        // Allow clicking cards to update URL
+        document.addEventListener('click', function(e) {
+            const card = e.target.closest('.card, .stats-card');
+            if (card && card.id) {
+                window.location.hash = card.id;
+            }
+        });
+    </script>
+    <a href="#" class="back-to-top" aria-label="Back to top">Back to top</a>
+    <div id="dblmoment-modal" class="gallery-modal">
+        <a href="#favourite-moments" class="gallery-modal-close" title="Close">&times;</a>
+        <div class="modal-content-split">
+            <div class="modal-text">
+                <h2 class="rgb-heading">Summoning the Featured Character</h2>
+                <p>One of my most thrilling moments in Dragon Ball Legends was finally summoning the new featured character during a special event. The excitement of summoning and getting the character you've been waiting for is unmatched! It's those rewarding moments that make the gacha experience so addictive and fun.</p>
+            </div>
+            <div class="modal-image">
+                <img src="summondbl.jpg" alt="Dragon Ball Legends summon moment" class="gallery-modal-img">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
